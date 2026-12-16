@@ -28,7 +28,6 @@
     "next": "^15.5.28",
     "react": "^19.2.1",
     "react-dom": "^19.2.1",
-    "react-scripts": "5.0.1",
     "realm-web": "^2.0.0",
     "recorder-js": "^1.0.7",
     "stream": "^0.0.3",
